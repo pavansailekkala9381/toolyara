@@ -1,0 +1,15 @@
+# Local Python and editor files
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local credentials and environment configuration
+.env
+.env.*
+!.env.example
+.openai/
+.netlify/

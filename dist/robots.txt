@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://toolyara.com/sitemap.xml
