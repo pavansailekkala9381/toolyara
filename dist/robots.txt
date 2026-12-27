@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://toolyara.com/sitemap.xml
+Sitemap: https://toolyara.netlify.app/sitemap.xml

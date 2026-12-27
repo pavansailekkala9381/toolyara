@@ -63,7 +63,7 @@ Replace YOUR_USERNAME and YOUR_REPOSITORY with your actual GitHub details. Authe
 
 Import the new GitHub repository into your Netlify account. Set the publish directory to dist, and leave the build command blank (the generated pages are already in the repository). The included netlify.toml specifies the publish directory.
 
-Before launching under a custom domain, update the origin variable at the top of build.py to your actual HTTPS domain and run the generator. This updates canonical URLs, the sitemap, Open Graph URLs and robots.txt. Commit and push again. The export uses https://toolyara.com as the proposed production domain for SEO. It is not confirmation that the domain is registered or connected. If you use a different domain, update the origin and regenerate before submitting the sitemap.
+Before launching under a custom domain, update the origin variable at the top of build.py to your actual HTTPS domain and run the generator. This updates canonical URLs, the sitemap, Open Graph URLs and robots.txt. Commit and push again. The export uses https://toolyara.netlify.app as the proposed production domain for SEO. It is not confirmation that the domain is registered or connected. If you use a different domain, update the origin and regenerate before submitting the sitemap.
 
 ## 6. Monetization and quality checks
 

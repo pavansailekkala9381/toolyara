@@ -9,7 +9,7 @@ Run `python build.py` to regenerate the 24 static HTML pages, sitemap and robots
 - On custom domain migration, replace the `origin` variable in build.py, rebuild and deploy.
 - Make the site publicly accessible and verify your own domain with Search Console, then submit /sitemap.xml and inspect index coverage.
 - Measure real search impressions and clicks; expand the pages with verified user needs and original examples. No traffic or ranking is guaranteed.
-- The canonical URLs default to the proposed production domain https://toolyara.com. Confirm and connect your actual domain, or change the origin variable before launch.
+- The canonical URLs default to the proposed production domain https://toolyara.netlify.app. Confirm and connect your actual domain, or change the origin variable before launch.
 
 ## Advertising
 Ad inventory placeholders are intentionally hidden at `[data-ad-slot]`. No ad scripts, publisher ID, analytics, or ads.txt authorization are set up yet.
